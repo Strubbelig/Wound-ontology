@@ -29,7 +29,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 GT = ROOT / "data" / "ground truth"
 OLD, NEW = GT / "ground_truth_final_2026-10-31d.owl", GT / "ground_truth_final_2026-10-31e.owl"
-MILD = ROOT.parent / "Disease ontologies" / "mild_2026-10-31.ttl"
+MILD = ROOT.parent / "MILD" / "mild_2026-10-31.ttl"
 WONT_IRI, MILD_IRI = "https://bioportal.bioontology.org/ontologies/WONT", "https://bioportal.bioontology.org/ontologies/MILD"
 CREATED = "2026-06-15"   # ground_truth.properties, created 2026-06-15 14:15 (see above)
 MODIFIED = "2026-10-31"

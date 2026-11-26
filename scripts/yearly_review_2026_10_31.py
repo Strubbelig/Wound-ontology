@@ -20,8 +20,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 GT = ROOT / "data" / "ground truth"
 WONT_OLD, WONT_NEW = GT / "ground_truth_final_2026-10-31c.owl", GT / "ground_truth_final_2026-10-31d.owl"
-MILD_OLD, MILD_NEW = (ROOT.parent / "Disease ontologies" / "mild_2026-10-30g.ttl",
-                      ROOT.parent / "Disease ontologies" / "mild_2026-10-31.ttl")
+MILD_OLD, MILD_NEW = (ROOT.parent / "MILD" / "mild_2026-10-30g.ttl",
+                      ROOT.parent / "MILD" / "mild_2026-10-31.ttl")
 WONT_IRI, MILD_IRI = "https://bioportal.bioontology.org/ontologies/WONT", "https://bioportal.bioontology.org/ontologies/MILD"
 WONT_SAYS = "WONT is developed by its author and, like MILD, reviewed at least once a year."
 MILD_SAYS = "MILD is reviewed at least once a year."

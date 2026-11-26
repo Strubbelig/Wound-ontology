@@ -11,7 +11,7 @@ RELEASE_DIR = output/release
 
 # Path to source OWL/OBO files (override on CLI if needed)
 # Note: spaces in path are handled via single-quoting in each recipe
-ONTO_DIR ?= /Users/Strubbelig/Library/Mobile Documents/com~apple~CloudDocs/Forschung/Flap ontology/Import-Ontologien
+ONTO_DIR ?= /Users/Strubbelig/Library/Mobile Documents/com~apple~CloudDocs/Forschung/OFL/Import-Ontologien
 
 ROBOT     = robot
 SLME_METHOD = bot

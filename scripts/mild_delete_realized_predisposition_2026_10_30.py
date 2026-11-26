@@ -20,8 +20,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-OLD = ROOT.parent / "Disease ontologies" / "mild_2026-10-30d.ttl"
-NEW = ROOT.parent / "Disease ontologies" / "mild_2026-10-30e.ttl"
+OLD = ROOT.parent / "MILD" / "mild_2026-10-30d.ttl"
+NEW = ROOT.parent / "MILD" / "mild_2026-10-30e.ttl"
 M = "https://bioportal.bioontology.org/ontologies/MILD/"
 GONE = "MILD_120014"
 

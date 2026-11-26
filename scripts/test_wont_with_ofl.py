@@ -5,7 +5,7 @@ getestet. müssen wir auf jeden fall machen". WONT is meant to fit OFL (thesis,
 aim 3); nobody had loaded the two together.
 
 A test ontology imports WONT (with MILD, the whole RO and BFO) and OFL 2.0.0
-(`Flap ontology/OFL Versionen/ofl_2.0.0.owl`, which imports the whole FMA
+(`OFL/Archive/Old ontology versions/ofl_2.0.0.owl`, which imports the whole FMA
 2020-04-13, OBI, PATO and RO). Every import resolves to a local file through a
 catalog made for the test: WONT's own catalog plus OFL and its imports (the
 local OBI, PATO and RO are other releases than OFL names; said in the report).
@@ -31,7 +31,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT)); sys.path.insert(0, str(ROOT / "src"))
 
 ONTO = ROOT.parent
-OFL = ONTO / "Flap ontology" / "OFL Versionen" / "ofl_2.0.0.owl"
+OFL = ONTO / "OFL" / "Archive" / "Old ontology versions" / "ofl_2.0.0.owl"
 IMPORTS = ONTO / "Import ontologies"
 #: `--tag NAME` writes to `output/wont_with_ofl_<date>_NAME/`, so a second run on one day keeps the first
 OUT = ROOT / "output" / (f"wont_with_ofl_{datetime.now():%Y-%m-%d}"

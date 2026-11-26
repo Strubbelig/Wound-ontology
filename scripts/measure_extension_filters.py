@@ -21,7 +21,7 @@ sys.path.insert(0, str(ROOT)); sys.path.insert(0, str(ROOT / "src"))
 
 EXT = ROOT / "output" / "owl" / "wont_extended.ttl"
 GT = ROOT / "data" / "ground truth" / "ground_truth_final.owl"
-MILD = ROOT.parent / "Disease ontologies" / "mild.ttl"
+MILD = ROOT.parent / "MILD" / "mild.ttl"
 NS = "https://bioportal.bioontology.org/ontologies/WONT/"
 PROV = "http://www.geneontology.org/formats/oboInOwl#source"
 

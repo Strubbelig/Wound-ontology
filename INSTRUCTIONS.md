@@ -1370,7 +1370,7 @@ that does not re-hear its own verdicts).
 A curated file (WONT, MILD) imports MILD's modules and nothing else. When a
 new external term is needed — a PATO determinate, a UBERON site — it is used
 in the curated file and the modules are regenerated
-(`../Disease ontologies/build_disease_proposal.sh --no-reason`); the module
+(`../MILD/build_disease_proposal.sh --no-reason`); the module
 then carries the term with its label and the axioms that ground it under BFO.
 No `owl:imports <http://purl.obolibrary.org/obo/.../releases/.../x.owl>` in a
 curated file, ever, and no module is hand-edited (the one exception,
@@ -4116,7 +4116,7 @@ wound is a blast injury is an injury.").**
   alle weg"): `material complication disease entity` (MILD_120051),
   `complication disease process` (MILD_120092), `disease complication
   diagnostic result` (MILD_120050). MILD is now a dated file as well,
-  `Disease ontologies/mild_2026-10-20.ttl` (`config/settings.MILD_TTL`, the
+  `MILD/mild_2026-10-20.ttl` (`config/settings.MILD_TTL`, the
   WONT catalog's MILD import, `build_disease_proposal.sh`); `mild.ttl` stays as
   it was. The 87 placements onto those classes are refused
   (`scripts/apply_mild_complication_2026_10_20.py`), and `complicated` /
@@ -5210,7 +5210,7 @@ Anderson). Review list: `data/llm_runs/claude_definitions_2026-10-30/review.md`;
 The curator: "übrigens haben wir bisher nie den import von ofl in wont
 getestet. müssen wir auf jeden fall machen". `scripts/test_wont_with_ofl.py`
 loads a test ontology importing WONT (`ground_truth_final_2026-10-30d.owl`,
-with MILD, the whole RO and BFO) and OFL 2.0.0 (`Flap ontology/OFL
+with MILD, the whole RO and BFO) and OFL 2.0.0 (`OFL/OFL
 Versionen/ofl_2.0.0.owl`, which imports the OBO FMA 2020-04-13, OBI, PATO and
 RO), every import from a local file, and reasons with ELK.
 

@@ -40,7 +40,7 @@ sys.path.insert(0, str(ROOT)); sys.path.insert(0, str(ROOT / "src"))
 OUT = ROOT / "output" / "owl"
 EXT = OUT / "wont_extended.ttl"
 GT = ROOT / "data" / "ground truth" / "ground_truth_final.owl"
-MILD = ROOT.parent / "Disease ontologies" / "mild.ttl"
+MILD = ROOT.parent / "MILD" / "mild.ttl"
 NS = "https://bioportal.bioontology.org/ontologies/WONT/"
 PROV = "http://www.geneontology.org/formats/oboInOwl#source"
 
@@ -112,7 +112,7 @@ def main(argv: list[str]) -> int:
 
     full = rdflib.Graph()
     full += cur
-    for m in (ROOT.parent / "Disease ontologies" / "Disease ontology modules").glob("*_module.owl"):
+    for m in (ROOT.parent / "MILD" / "Disease ontology modules").glob("*_module.owl"):
         try:
             full.parse(m)
         except Exception as exc:                 # reported, never silent

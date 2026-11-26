@@ -23,8 +23,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-OLD = ROOT.parent / "Disease ontologies" / "mild_2026-10-30f.ttl"
-NEW = ROOT.parent / "Disease ontologies" / "mild_2026-10-30g.ttl"
+OLD = ROOT.parent / "MILD" / "mild_2026-10-30f.ttl"
+NEW = ROOT.parent / "MILD" / "mild_2026-10-30g.ttl"
 COMMITMENT_OLD = (
     "MODEL COMMITMENT (2 of 4) - pathologicity is a declared primitive. What makes a disorder pathological is "
     "ASSERTED by criteria, never inferred. MILD adopts Hucklenbroich's criteria - threat to life, pain and "

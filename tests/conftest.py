@@ -2,7 +2,7 @@
 
 On 2026-08-21 the VS Code Test Explorer ran the suite under the python.org
 framework build (/usr/local/bin/python3, 3.12.2) instead of onto_env, because
-the workspace root is Ontology/ and only the nested "Wound ontology/.vscode/"
+the workspace root is Ontology/ and only the nested "WONT extension pipeline/.vscode/"
 settings pinned an interpreter. The symptom was 24 identical
 ``ModuleNotFoundError: No module named 'torch'`` tracebacks in
 test_embeddings.py -- which reads as "the embedding code is broken" rather than

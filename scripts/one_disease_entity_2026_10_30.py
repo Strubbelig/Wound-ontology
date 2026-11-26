@@ -43,7 +43,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT)); sys.path.insert(0, str(ROOT / "src"))
 
-DISEASE = ROOT.parent / "Disease ontologies"
+DISEASE = ROOT.parent / "MILD"
 MILD_OLD, MILD_NEW = DISEASE / "mild_2026-10-30b.ttl", DISEASE / "mild_2026-10-30c.ttl"
 GT_DIR = ROOT / "data" / "ground truth"
 WONT_OLD, WONT_NEW = GT_DIR / "ground_truth_final_2026-10-29.owl", GT_DIR / "ground_truth_final_2026-10-30.owl"

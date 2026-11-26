@@ -18,8 +18,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-OLD = ROOT.parent / "Disease ontologies" / "mild_2026-10-30e.ttl"
-NEW = ROOT.parent / "Disease ontologies" / "mild_2026-10-30f.ttl"
+OLD = ROOT.parent / "MILD" / "mild_2026-10-30e.ttl"
+NEW = ROOT.parent / "MILD" / "mild_2026-10-30f.ttl"
 ONTO = "https://bioportal.bioontology.org/ontologies/MILD"
 IMPORTS = ["http://purl.obolibrary.org/obo/bfo/2020/bfo-core.owl",
            "http://purl.obolibrary.org/obo/ro/releases/2025-12-17/ro.owl"]

@@ -29,8 +29,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-OLD = ROOT.parent / "Disease ontologies" / "mild_2026-10-30.ttl"
-NEW = ROOT.parent / "Disease ontologies" / "mild_2026-10-30b.ttl"
+OLD = ROOT.parent / "MILD" / "mild_2026-10-30.ttl"
+NEW = ROOT.parent / "MILD" / "mild_2026-10-30b.ttl"
 M = "https://bioportal.bioontology.org/ontologies/MILD/"
 OBO = "http://purl.obolibrary.org/obo/"
 DEV_DEF = ("A process that has as output a pathological disorder and that has as its end boundary a threshold "

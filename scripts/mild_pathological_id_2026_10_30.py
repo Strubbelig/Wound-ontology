@@ -22,8 +22,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-OLD = ROOT.parent / "Disease ontologies" / "mild_2026-10-30c.ttl"
-NEW = ROOT.parent / "Disease ontologies" / "mild_2026-10-30d.ttl"
+OLD = ROOT.parent / "MILD" / "mild_2026-10-30c.ttl"
+NEW = ROOT.parent / "MILD" / "mild_2026-10-30d.ttl"
 M = "https://bioportal.bioontology.org/ontologies/MILD/"
 FROM, TO = "MILD_000600", "MILD_120102"
 DEFINITION = ("A quality that a material entity has because medicine classifies it as pathological. Pathologicity "

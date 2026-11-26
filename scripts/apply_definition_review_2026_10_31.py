@@ -42,8 +42,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 GT = ROOT / "data" / "ground truth"
 OLD, NEW = GT / "ground_truth_final_2026-10-31e.owl", GT / "ground_truth_final_2026-10-31f.owl"
-MILD_OLD, MILD_NEW = (ROOT.parent / "Disease ontologies" / "mild_2026-10-31.ttl",
-                      ROOT.parent / "Disease ontologies" / "mild_2026-10-31b.ttl")
+MILD_OLD, MILD_NEW = (ROOT.parent / "MILD" / "mild_2026-10-31.ttl",
+                      ROOT.parent / "MILD" / "mild_2026-10-31b.ttl")
 ANSWERS = ROOT / "data" / "review" / "definition_review_2026-10-31" / "answers"
 W = "https://bioportal.bioontology.org/ontologies/WONT/"
 MILD_NS = "https://bioportal.bioontology.org/ontologies/MILD/"
